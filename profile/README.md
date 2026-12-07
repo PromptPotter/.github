@@ -2,7 +2,7 @@
   <a href="https://promptpotter.com"><img src="https://1tw5toebpxy09cvq.public.blob.vercel-storage.com/readme/wordmark.png" alt="PromptPotter" width="300"></a>
 </p>
 
-<h3 align="center">LLM-driven evolution of prompts and pipelines</h3>
+<h3 align="center">Prompt optimization by LLM-driven program evolution</h3>
 
 <p align="center">
   Hand it a labeled dataset and a pipeline. It evolves the prompt <b>and</b> the pipeline's parameters together,<br>
